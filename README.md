@@ -48,12 +48,11 @@ A modern, full-stack e-commerce application built with Next.js 14, MongoDB, Next
    ```
 
 3. **Environment Setup:**
-   Your `.env.local` file is already configured with:
-   ```
-   MONGODB_URI=mongodb://Ali:v2m5fYbF6jCGPdy1@ac-hebffgg-shard-00-00.o6ldh7d.mongodb.net:27017,ac-hebffgg-shard-00-01.o6ldh7d.mongodb.net:27017,ac-hebffgg-shard-00-02.o6ldh7d.mongodb.net:27017/bella?ssl=true&replicaSet=atlas-2ndywi-shard-0&authSource=admin&appName=Cluster0
-   NEXTAUTH_SECRET=M_Yousaf_secret_key121!
-   NEXTAUTH_URL=http://localhost:3000
-   ```
+   Your `.env.local` 
+MONGODB_URI=
+NEXTAUTH_SECRET=
+NEXTAUTH_URL=http://localhost:3000
+   
 
 4. **Initialize the database:**
    ```bash
@@ -79,8 +78,8 @@ A modern, full-stack e-commerce application built with Next.js 14, MongoDB, Next
    - Login Page: `http://localhost:3000/login`
 
 3. **Test Accounts:**
-   - **Customer:** `test@test.com` / `123456`
-   - **Admin:** `admin@test.com` / `admin123`
+   - **Customer:** `customer@aviron.com` / `password123`
+   - **Admin:** `admin@aviron.com` / `password123`
 
 ## 📁 Project Structure
 
@@ -217,3 +216,5 @@ src/
 ## 📄 License
 
 This project is licensed under the MIT License.
+
+> **Note:** This project is for educational and demonstration purposes only. Product data is sample data and some images are used as placeholders.
